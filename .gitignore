@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Turborepo
+.turbo/
+
+# Build outputs
+dist/
+.next/
+build/
+out/
+
+# Database
+*.db
+*.sqlite
+postgres-data/
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# Python
+*.pyc
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
